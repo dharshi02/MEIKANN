@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "description": "Local reference database for MEIKANN sender verification. Official business contacts and domains are compiled from publicly published institutional channels. Reported entries represent local/sample threat-intelligence records for scam pattern demonstration and are NOT exhaustive national registries.",
+    "last_updated": "2026-12-22",
+    "official_contacts_note": "Matches against publicly known official domains or toll-free numbers. A match in a text message does NOT guarantee the message itself was sent by that organization (sender IDs/numbers can be spoofed)."
+  },
+  "official_brands": [
+    {
+      "name": "State Bank of India (SBI)",
+      "aliases": ["sbi", "state bank", "yonosbi", "yono sbi", "onlinesbi"],
+      "official_domains": ["sbi.co.in", "onlinesbi.sbi", "onlinesbi.com"],
+      "official_phones": ["+9118001234", "+9118002100", "+911800112211", "+9118004253800", "+918026599990"],
+      "official_short_numbers": ["18001234", "18002100", "1800112211", "18004253800"]
+    },
+    {
+      "name": "HDFC Bank",
+      "aliases": ["hdfc", "hdfc bank", "hdfcbank"],
+      "official_domains": ["hdfcbank.com", "hdfcbank.net"],
+      "official_phones": ["+9118002026161", "+9118002600", "+9118001600"],
+      "official_short_numbers": ["18002026161", "18002600", "18001600"]
+    },
+    {
+      "name": "ICICI Bank",
+      "aliases": ["icici", "icici bank", "icicibank", "imobile"],
+      "official_domains": ["icicibank.com", "icicibank.in"],
+      "official_phones": ["+9118001080"],
+      "official_short_numbers": ["18001080"]
+    },
+    {
+      "name": "Axis Bank",
+      "aliases": ["axis", "axis bank", "axisbank"],
+      "official_domains": ["axisbank.com", "axisbank.co.in"],
+      "official_phones": ["+9118604195555", "+9118605005555"],
+      "official_short_numbers": ["18604195555", "18605005555"]
+    },
+    {
+      "name": "Reserve Bank of India (RBI)",
+      "aliases": ["rbi", "reserve bank", "reserve bank of india"],
+      "official_domains": ["rbi.org.in"],
+      "official_phones": ["+9114440"],
+      "official_short_numbers": ["14440"]
+    },
+    {
+      "name": "Income Tax Department (India)",
+      "aliases": ["income tax", "incometax", "it department", "pan card", "efiling"],
+      "official_domains": ["incometax.gov.in", "incometaxindia.gov.in"],
+      "official_phones": ["+9118001030025", "+9118004190025"],
+      "official_short_numbers": ["18001030025", "18004190025"]
+    },
+    {
+      "name": "India Post",
+      "aliases": ["india post", "indiapost", "speed post", "post office"],
+      "official_domains": ["indiapost.gov.in"],
+      "official_phones": ["+9118002666868"],
+      "official_short_numbers": ["18002666868"]
+    },
+    {
+      "name": "National Cyber Crime Reporting Portal",
+      "aliases": ["cybercrime", "cyber crime", "i4c", "1930"],
+      "official_domains": ["cybercrime.gov.in"],
+      "official_phones": ["+911930"],
+      "official_short_numbers": ["1930"]
+    },
+    {
+      "name": "Paytm",
+      "aliases": ["paytm"],
+      "official_domains": ["paytm.com", "paytmbank.com"],
+      "official_phones": ["+911204456456"],
+      "official_short_numbers": ["01204456456"]
+    },
+    {
+      "name": "PhonePe",
+      "aliases": ["phonepe", "phone pe"],
+      "official_domains": ["phonepe.com"],
+      "official_phones": ["+918068727374", "+912268727374"],
+      "official_short_numbers": ["08068727374", "02268727374"]
+    },
+    {
+      "name": "Amazon India",
+      "aliases": ["amazon", "amazon.in", "prime"],
+      "official_domains": ["amazon.in", "amazon.com"],
+      "official_phones": ["+91180030009009", "+911800120009009"],
+      "official_short_numbers": ["180030009009", "1800120009009"]
+    },
+    {
+      "name": "IRCTC",
+      "aliases": ["irctc", "indian railways"],
+      "official_domains": ["irctc.co.in"],
+      "official_phones": ["+9114646"],
+      "official_short_numbers": ["14646"]
+    },
+    {
+      "name": "Google",
+      "aliases": ["google", "gmail", "google pay", "gpay"],
+      "official_domains": ["google.com", "google.co.in", "gmail.com"],
+      "official_phones": ["+9118004190157"],
+      "official_short_numbers": ["18004190157"]
+    },
+    {
+      "name": "UIDAI (Aadhaar)",
+      "aliases": ["aadhaar", "aadhar", "uidai"],
+      "official_domains": ["uidai.gov.in"],
+      "official_phones": ["+911947"],
+      "official_short_numbers": ["1947"]
+    },
+    {
+      "name": "EPFO",
+      "aliases": ["epfo", "provident fund", "pf account"],
+      "official_domains": ["epfindia.gov.in"],
+      "official_phones": ["+911800118005"],
+      "official_short_numbers": ["1800118005"]
+    }
+  ],
+  "reported_phones": [
+    {
+      "number": "+919876500001",
+      "category": "Local Test Record – Fake Bank / KYC Scam",
+      "report_count": 14,
+      "source": "MEIKANN local reference dataset (sample test entry)"
+    },
+    {
+      "number": "+919999900009",
+      "category": "Local Test Record – Fake Customer Care",
+      "report_count": 9,
+      "source": "MEIKANN local reference dataset (sample test entry)"
+    }
+  ],
+  "reported_emails": [
+    {
+      "email": "kyc-update@sbi-secure-verify.xyz",
+      "category": "Local Test Record – Bank Phishing",
+      "report_count": 21,
+      "source": "MEIKANN local reference dataset (sample test entry)"
+    },
+    {
+      "email": "hr.workfromhome.india@gmail-careers-pay.top",
+      "category": "Local Test Record – Fake Job Offer",
+      "report_count": 11,
+      "source": "MEIKANN local reference dataset (sample test entry)"
+    }
+  ],
+  "suspicious_tlds": [
+    ".xyz", ".top", ".click", ".vip", ".loan", ".win", ".gq", ".tk", ".ml",
+    ".cf", ".ga", ".zip", ".mov", ".buzz", ".monster", ".work", ".quest",
+    ".cfd", ".sbs", ".icu", ".shop", ".online", ".site", ".live", ".club",
+    ".support", ".info", ".cc", ".rest", ".bond", ".lat"
+  ],
+  "url_shorteners": [
+    "bit.ly", "tinyurl.com", "t.co", "goo.gl", "ow.ly", "is.gd", "buff.ly",
+    "cutt.ly", "rb.gy", "shorturl.at", "rebrand.ly", "tiny.cc", "soo.gd"
+  ],
+  "free_email_providers": [
+    "gmail.com", "yahoo.com", "yahoo.co.in", "outlook.com", "hotmail.com",
+    "live.com", "icloud.com", "protonmail.com", "proton.me", "rediffmail.com",
+    "zoho.com", "yandex.com", "mail.com", "gmx.com"
+  ]
+}
