@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://meikann.onrender.com/api/:path*"
+    }
+  ]
+}
